@@ -19,6 +19,8 @@ Each mentor ends with a quick quiz. Your gears and lessons are saved in **Pip's 
 
 There are also **13 optional workshop notes** from townsfolk, based on what was actually taught at the hackathon: GitHub Copilot, Google AI Studio, prompting, REST APIs, cybersecurity, full stack, Arduino, industry mixers, game feel, pivoting, setup errors, taking notes, and prompting the Brass Brain in small steps.
 
+**[Play it in your browser](https://nickulio.github.io/lodestone/)**
+
 ## Controls
 
 | Key | Action |
